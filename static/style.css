@@ -1,0 +1,128 @@
+
+/* Global Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: linear-gradient(135deg, #e0eaff, #f3e8ff);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+main {
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(67, 56, 202, 0.12);
+    transition: transform 0.3s ease;
+}
+
+main:hover {
+    transform: translateY(-4px);
+}
+
+/* Heading */
+h1 {
+    color: #4338ca;
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border: 2px solid #dbe3f0;
+    border-radius: 10px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #3730a3, #6d28d9);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(79, 70, 229, 0.25);
+}
+
+/* Reply Section */
+.reply {
+    margin-top: 25px;
+    padding: 16px;
+    border-left: 5px solid #16a34a;
+    background: #ecfdf5;
+    border-radius: 10px;
+    color: #166534;
+    line-height: 1.6;
+}
+
+.reply.unknown,
+.reply.error {
+    border-left-color: #f59e0b;
+    background: #fffbeb;
+    color: #92400e;
+}
+
+/* Source */
+.source {
+    font-weight: 700;
+    color: #4f46e5;
+}
+
+/* Note */
+.note {
+    color: #64748b;
+    font-size: 0.9rem;
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    main {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+}
